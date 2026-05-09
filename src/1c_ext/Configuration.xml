@@ -73,11 +73,14 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>mcp_MCPСервер</Subsystem>
+			<Subsystem>mcp_Мсп_Провайдеры</Subsystem>
 			<CommonModule>mcp_ОбщегоНазначения</CommonModule>
 			<CommonModule>mcp_КонтейнерыПовтИсп</CommonModule>
 			<CommonModule>mcp_Метаданные</CommonModule>
 			<CommonModule>mcp_Выполнение</CommonModule>
 			<CommonModule>mcp_Содержимое</CommonModule>
+			<CommonModule>mcp_МспПровайдер</CommonModule>
+			<CommonModule>mcp_МспПровайдерСервер</CommonModule>
 			<HTTPService>mcp_APIBackend</HTTPService>
 			<DataProcessor>mcp_УправлениеСервером</DataProcessor>
 			<DataProcessor>mcp_ИнструментДанныеОКонфигурации</DataProcessor>
